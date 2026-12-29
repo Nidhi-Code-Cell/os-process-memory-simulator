@@ -1,0 +1,41 @@
+# C / CMake
+build/
+cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+*.o
+*.obj
+*.so
+*.dll
+*.dylib
+*.a
+*.lib
+*.exe
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+backend/app/engine_bridge/_ossim_cffi*
+backend/app/engine_bridge/_ossim_cffi.c
+
+# Node
+node_modules/
+frontend/dist/
+frontend/coverage/
+*.log
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
