@@ -1,0 +1,23 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Remind C engine build and test after C edits",
+      "trigger": "PostFileSave",
+      "matcher": "engine/.*\\.(c|h)$",
+      "action": {
+        "type": "command",
+        "command": "echo \"[Kiro Hook] C file changed — run: cmake --build engine/build && ctest --test-dir engine/build --output-on-failure\""
+      }
+    },
+    {
+      "name": "Remind Python lint and pytest after backend edits",
+      "trigger": "PostFileSave",
+      "matcher": "backend/.*\\.py$",
+      "action": {
+        "type": "command",
+        "command": "echo \"[Kiro Hook] Python file changed — run: cd backend && ruff check app tests && pytest\""
+      }
+    }
+  ]
+}
